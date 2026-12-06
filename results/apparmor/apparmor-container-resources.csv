@@ -1,0 +1,27 @@
+container,cpu_percent,memory_usage,memory_percent
+zerotrust-container,0.00%,924KiB / 5.235GiB,0.02%
+zerotrust-container,0.00%,872KiB / 5.235GiB,0.02%
+zerotrust-container,0.00%,872KiB / 5.235GiB,0.02%
+zerotrust-container,0.00%,684KiB / 5.235GiB,0.01%
+zerotrust-container,0.00%,684KiB / 5.235GiB,0.01%
+zerotrust-container,96.36%,7.613MiB / 5.235GiB,0.14%
+zerotrust-container,87.27%,7.844MiB / 5.235GiB,0.15%
+zerotrust-container,98.38%,7.953MiB / 5.235GiB,0.15%
+zerotrust-container,99.95%,7.359MiB / 5.235GiB,0.14%
+zerotrust-container,86.71%,6.898MiB / 5.235GiB,0.13%
+zerotrust-container,99.59%,7.621MiB / 5.235GiB,0.14%
+zerotrust-container,93.72%,6.637MiB / 5.235GiB,0.12%
+zerotrust-container,97.13%,7.195MiB / 5.235GiB,0.13%
+zerotrust-container,92.27%,7.609MiB / 5.235GiB,0.14%
+zerotrust-container,99.24%,7.246MiB / 5.235GiB,0.14%
+zerotrust-container,88.74%,7.773MiB / 5.235GiB,0.15%
+zerotrust-container,102.04%,7.312MiB / 5.235GiB,0.14%
+zerotrust-container,101.04%,7.297MiB / 5.235GiB,0.14%
+zerotrust-container,100.42%,7.484MiB / 5.235GiB,0.14%
+zerotrust-container,101.47%,7.258MiB / 5.235GiB,0.14%
+zerotrust-container,101.98%,7.727MiB / 5.235GiB,0.14%
+zerotrust-container,100.74%,7.113MiB / 5.235GiB,0.13%
+zerotrust-container,100.25%,7.102MiB / 5.235GiB,0.13%
+zerotrust-container,80.37%,7.195MiB / 5.235GiB,0.13%
+zerotrust-container,96.93%,7.504MiB / 5.235GiB,0.14%
+zerotrust-container,46.20%,1.48MiB / 5.235GiB,0.03%

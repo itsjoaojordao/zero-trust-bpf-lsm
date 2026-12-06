@@ -1,0 +1,5 @@
+containers:
+  enrich: true
+  sockets:
+    - runtime: docker
+      socket: /var/run/docker.sock

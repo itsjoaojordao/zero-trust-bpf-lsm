@@ -1,0 +1,22 @@
+#include <tunables/global>
+
+profile zerotrust-lab flags=(attach_disconnected,mediate_deleted) {
+    #include <abstractions/base>
+
+    # Permit general read access and inherited execution in the test environment
+    /** r,
+    /** ix,
+
+    # Permit read and write access to the public test area
+    /opt/lab/public/** rw,
+
+    # Deny read and write access to protected files
+    audit deny /opt/lab/secure/** rw,
+
+    # Deny execution of the unauthorized test script
+    audit deny /opt/lab/bin/forbidden.sh x,
+
+    /dev/tty rw,
+    /dev/pts/** rw,
+    /home/lab/.bash_history rw,
+}

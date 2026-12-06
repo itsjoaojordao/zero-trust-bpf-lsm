@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Runtime-generated benchmark outputs and temporary files
+workload/public/*-results.csv
+workload/public/benchmark-write.tmp
+workload/public/security-test.tmp
+
+# Local environment and editor files
+.env
+.vscode/
+.idea/
+.DS_Store
+
+# Build artifacts
+*.log
